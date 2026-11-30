@@ -1,0 +1,18 @@
+---
+description: This notebook and the functions in 'helpers.py' provide a repeatable framework for executing
+  hyperparameter search via DataRobot's Python client.
+file_name: HyperParam_Opt_Core_concepts.ipynb
+languages:
+  - python
+authors:
+  - Bogdan Tsal-Tsalko
+authors_email:
+  - bogdan.tsal-tsalko@datarobot.com
+smoke_test:
+  run_smoke_test: false
+maintainers:
+  - Chandler McCann
+maintainers_email:
+  - chandler.mccann@datarobot.com
+tags: []
+title: Hyperparameter optimization workflow

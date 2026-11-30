@@ -1,0 +1,19 @@
+---
+description: "This notebook illustrates an end-to-end demand forecasting workflow in DataRobot.\nTime\
+  \ series forecasting in DataRobot has a suite of tools and approaches to handle highly complex multiseries\
+  \ problems."
+file_name: End_to_end_demand_forecasting_retraining.ipynb
+languages:
+  - python
+authors:
+  - Andrii Kruchko
+authors_email:
+  - andrii.kruchko@datarobot.com
+smoke_test:
+  run_smoke_test: false
+maintainers:
+  - Chandler McCann
+maintainers_email:
+  - chandler.mccann@datarobot.com
+tags: []
+title: End-to-end demand forecasting and retraining workflow

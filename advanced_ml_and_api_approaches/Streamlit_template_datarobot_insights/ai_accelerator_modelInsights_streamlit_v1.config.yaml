@@ -1,0 +1,15 @@
+---
+description: "This notebook shows how to build an app presenting Datarobot predictions and explanation\
+  \ for your business stakeholders.\nThis workflow uses churn prediction use case as an example to build\
+  \ an app using prediction output."
+file_name: ai_accelerator_modelInsights_streamlit_v1.ipynb
+languages:
+  - python
+maintainers:
+  - João Gomes
+maintainers_email:
+  - joao@datarobot.com
+smoke_test:
+  run_smoke_test: false
+tags: []
+title: ModelInsights App In Streamlit
